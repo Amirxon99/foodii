@@ -2,7 +2,9 @@ import React from 'react'
 import "./main.css"
 function Main() {
   return (
-    <div>Main</div>
+    <div>
+      <h1>Main kodlarni yozdim</h1>
+    </div>
   )
 }
 
